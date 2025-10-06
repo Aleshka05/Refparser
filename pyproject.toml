@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "refparser"
+version = "0.1.0"
+description = "Showcase async scraping pipeline with a clean CLI and structure"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Your Name"}]
+license = {text = "MIT"}
+dependencies = [
+   "typer>=0.12.3",
+  "rich>=13.8.0",
+  "pydantic>=2.8.0",
+  "pydantic-settings>=2.4.0",
+  "SQLAlchemy[asyncio]>=2.0.35",
+  "aiosqlite>=0.20.0",
+  "httpx[http2]>=0.27.0",
+  "tenacity>=8.5.0",
+  "selectolax>=0.3.21",
+  "feedparser>=6.0.11",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "ruff>=0.6.9",
+  "mypy>=1.11.2",
+  "pre-commit>=3.8.0",
+  "types-requests",
+  "pytest-asyncio>=0.24.0",
+]
+
+[project.scripts]
+refparser = "refparser.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+lint.select = ["E", "F", "I", "UP", "B", "N", "S", "ASYNC", "FBT", "C4", "SIM"]
+lint.ignore = ["S101"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true
+warn_unused_ignores = true
+disallow_untyped_defs = true
+disallow_any_generics = true
+no_implicit_optional = true
+ignore_missing_imports = true
+plugins = []

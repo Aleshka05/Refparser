@@ -1,0 +1,662 @@
+[
+  {
+    "source": "github",
+    "source_id": "microsoft/BitNet@daily",
+    "title": "   microsoft / BitNet",
+    "url": "https://github.com/microsoft/BitNet",
+    "description": "Official inference framework for 1-bit LLMs",
+    "extra": {
+      "period": "daily",
+      "language": "Python",
+      "stars": "23662"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Flowseal/zapret-discord-youtube@daily",
+    "title": "   Flowseal / zapret-discord-youtube",
+    "url": "https://github.com/Flowseal/zapret-discord-youtube",
+    "description": null,
+    "extra": {
+      "period": "daily",
+      "language": "Batchfile",
+      "stars": "16911"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "juspay/hyperswitch@daily",
+    "title": "   juspay / hyperswitch",
+    "url": "https://github.com/juspay/hyperswitch",
+    "description": "An open source payments switch written in Rust to make payments fast, reliable and affordable",
+    "extra": {
+      "period": "daily",
+      "language": "Rust",
+      "stars": "36111"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "meshery/meshery@daily",
+    "title": "   meshery / meshery",
+    "url": "https://github.com/meshery/meshery",
+    "description": "Meshery, the cloud native manager",
+    "extra": {
+      "period": "daily",
+      "language": "JavaScript",
+      "stars": "8607"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Stremio/stremio-web@daily",
+    "title": "   Stremio / stremio-web",
+    "url": "https://github.com/Stremio/stremio-web",
+    "description": "Stremio - Freedom to Stream",
+    "extra": {
+      "period": "daily",
+      "language": "JavaScript",
+      "stars": "2263"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "glide-browser/glide@daily",
+    "title": "   glide-browser / glide",
+    "url": "https://github.com/glide-browser/glide",
+    "description": "An extensible and keyboard-focused web browser",
+    "extra": {
+      "period": "daily",
+      "language": "TypeScript",
+      "stars": "804"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "comfyanonymous/ComfyUI@daily",
+    "title": "   comfyanonymous / ComfyUI",
+    "url": "https://github.com/comfyanonymous/ComfyUI",
+    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
+    "extra": {
+      "period": "daily",
+      "language": "Python",
+      "stars": "90222"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "hsliuping/TradingAgents-CN@daily",
+    "title": "   hsliuping / TradingAgents-CN",
+    "url": "https://github.com/hsliuping/TradingAgents-CN",
+    "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+    "extra": {
+      "period": "daily",
+      "language": "Python",
+      "stars": "9366"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "kestra-io/kestra@daily",
+    "title": "   kestra-io / kestra",
+    "url": "https://github.com/kestra-io/kestra",
+    "description": "Orchestrate everything - from scripts to data, infra, AI, and business - as code, with UI and AI Copilot. Simple. Fast. Scalable.",
+    "extra": {
+      "period": "daily",
+      "language": "Java",
+      "stars": "22081"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "meshtastic/firmware@daily",
+    "title": "   meshtastic / firmware",
+    "url": "https://github.com/meshtastic/firmware",
+    "description": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
+    "extra": {
+      "period": "daily",
+      "language": "C++",
+      "stars": "5833"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "pathwaycom/pathway@daily",
+    "title": "   pathwaycom / pathway",
+    "url": "https://github.com/pathwaycom/pathway",
+    "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+    "extra": {
+      "period": "daily",
+      "language": "Python",
+      "stars": "45098"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "YaLTeR/niri@daily",
+    "title": "   YaLTeR / niri",
+    "url": "https://github.com/YaLTeR/niri",
+    "description": "A scrollable-tiling Wayland compositor.",
+    "extra": {
+      "period": "daily",
+      "language": "Rust",
+      "stars": "12748"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "audacity/audacity@daily",
+    "title": "   audacity / audacity",
+    "url": "https://github.com/audacity/audacity",
+    "description": "Audio Editor",
+    "extra": {
+      "period": "daily",
+      "language": "C++",
+      "stars": "14791"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "xtekky/gpt4free@daily",
+    "title": "   xtekky / gpt4free",
+    "url": "https://github.com/xtekky/gpt4free",
+    "description": "The official gpt4free repository | various collection of powerful language models | o4, o3 and deepseek r1, gpt-4.1, gemini 2.5",
+    "extra": {
+      "period": "daily",
+      "language": "Python",
+      "stars": "65355"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "airweave-ai/airweave@daily",
+    "title": "   airweave-ai / airweave",
+    "url": "https://github.com/airweave-ai/airweave",
+    "description": "Airweave lets agents search any app",
+    "extra": {
+      "period": "daily",
+      "language": "Python",
+      "stars": "4084"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "evcc-io/evcc@daily",
+    "title": "   evcc-io / evcc",
+    "url": "https://github.com/evcc-io/evcc",
+    "description": "solar charging ☀️🚘",
+    "extra": {
+      "period": "daily",
+      "language": "Go",
+      "stars": "5510"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Infisical/infisical@daily",
+    "title": "   Infisical / infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "description": "Infisical is the open-source platform for secrets management, PKI, and SSH access.",
+    "extra": {
+      "period": "daily",
+      "language": "TypeScript",
+      "stars": "20749"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "aandrew-me/ytDownloader@daily",
+    "title": "   aandrew-me / ytDownloader",
+    "url": "https://github.com/aandrew-me/ytDownloader",
+    "description": "Desktop App for downloading Videos and Audios from hundreds of sites",
+    "extra": {
+      "period": "daily",
+      "language": "JavaScript",
+      "stars": "2437"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "expressjs/express@daily",
+    "title": "   expressjs / express",
+    "url": "https://github.com/expressjs/express",
+    "description": "Fast, unopinionated, minimalist web framework for node.",
+    "extra": {
+      "period": "daily",
+      "language": "JavaScript",
+      "stars": "67891"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "amir1376/ab-download-manager@daily",
+    "title": "   amir1376 / ab-download-manager",
+    "url": "https://github.com/amir1376/ab-download-manager",
+    "description": "A Download Manager that speeds up your downloads",
+    "extra": {
+      "period": "daily",
+      "language": "Kotlin",
+      "stars": "10342"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "harry0703/MoneyPrinterTurbo@weekly",
+    "title": "   harry0703 / MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "description": "利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.",
+    "extra": {
+      "period": "weekly",
+      "language": "Python",
+      "stars": "45707"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "nextcloud/server@weekly",
+    "title": "   nextcloud / server",
+    "url": "https://github.com/nextcloud/server",
+    "description": "☁️ Nextcloud server, a safe home for all your data",
+    "extra": {
+      "period": "weekly",
+      "language": "PHP",
+      "stars": "32764"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "anthropics/claude-agent-sdk-python@weekly",
+    "title": "   anthropics / claude-agent-sdk-python",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python",
+    "description": null,
+    "extra": {
+      "period": "weekly",
+      "language": "Python",
+      "stars": "2205"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Done-0/fuck-u-code@weekly",
+    "title": "   Done-0 / fuck-u-code",
+    "url": "https://github.com/Done-0/fuck-u-code",
+    "description": "Legacy-Mess Detector – assess the “legacy-mess level” of your code and output a beautiful report | 屎山代码检测器，评估代码的“屎山等级”并输出美观的报告",
+    "extra": {
+      "period": "weekly",
+      "language": "Go",
+      "stars": "5038"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "hsliuping/TradingAgents-CN@weekly",
+    "title": "   hsliuping / TradingAgents-CN",
+    "url": "https://github.com/hsliuping/TradingAgents-CN",
+    "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+    "extra": {
+      "period": "weekly",
+      "language": "Python",
+      "stars": "9366"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "commaai/openpilot@weekly",
+    "title": "   commaai / openpilot",
+    "url": "https://github.com/commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "extra": {
+      "period": "weekly",
+      "language": "Python",
+      "stars": "58237"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "kamranahmedse/developer-roadmap@weekly",
+    "title": "   kamranahmedse / developer-roadmap",
+    "url": "https://github.com/kamranahmedse/developer-roadmap",
+    "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+    "extra": {
+      "period": "weekly",
+      "language": "TypeScript",
+      "stars": "339667"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "humanlayer/humanlayer@weekly",
+    "title": "   humanlayer / humanlayer",
+    "url": "https://github.com/humanlayer/humanlayer",
+    "description": "The best way to get AI coding agents to solve hard problems in complex codebases.",
+    "extra": {
+      "period": "weekly",
+      "language": "TypeScript",
+      "stars": "5596"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "anthropics/claude-cookbooks@weekly",
+    "title": "   anthropics / claude-cookbooks",
+    "url": "https://github.com/anthropics/claude-cookbooks",
+    "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+    "extra": {
+      "period": "weekly",
+      "language": "Jupyter Notebook",
+      "stars": "20613"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "TheAlgorithms/Java@weekly",
+    "title": "   TheAlgorithms / Java",
+    "url": "https://github.com/TheAlgorithms/Java",
+    "description": "All Algorithms implemented in Java",
+    "extra": {
+      "period": "weekly",
+      "language": "Java",
+      "stars": "63761"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "typst/typst@weekly",
+    "title": "   typst / typst",
+    "url": "https://github.com/typst/typst",
+    "description": "A new markup-based typesetting system that is powerful and easy to learn.",
+    "extra": {
+      "period": "weekly",
+      "language": "Rust",
+      "stars": "46665"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "apache/gravitino@weekly",
+    "title": "   apache / gravitino",
+    "url": "https://github.com/apache/gravitino",
+    "description": "World's most powerful open data catalog for building a high-performance, geo-distributed and federated metadata lake.",
+    "extra": {
+      "period": "weekly",
+      "language": "Java",
+      "stars": "2091"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "oauth2-proxy/oauth2-proxy@weekly",
+    "title": "   oauth2-proxy / oauth2-proxy",
+    "url": "https://github.com/oauth2-proxy/oauth2-proxy",
+    "description": "A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers.",
+    "extra": {
+      "period": "weekly",
+      "language": "Go",
+      "stars": "12836"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "TanStack/router@weekly",
+    "title": "   TanStack / router",
+    "url": "https://github.com/TanStack/router",
+    "description": "🤖 Fully typesafe Router for React (and friends) w/ built-in caching, 1st class search-param APIs, client-side cache integration and isomorphic rendering.",
+    "extra": {
+      "period": "weekly",
+      "language": "TypeScript",
+      "stars": "11621"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "public-apis/public-apis@weekly",
+    "title": "   public-apis / public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "extra": {
+      "period": "weekly",
+      "language": "Python",
+      "stars": "367586"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Flowseal/zapret-discord-youtube@weekly",
+    "title": "   Flowseal / zapret-discord-youtube",
+    "url": "https://github.com/Flowseal/zapret-discord-youtube",
+    "description": null,
+    "extra": {
+      "period": "weekly",
+      "language": "Batchfile",
+      "stars": "16911"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "YaLTeR/niri@weekly",
+    "title": "   YaLTeR / niri",
+    "url": "https://github.com/YaLTeR/niri",
+    "description": "A scrollable-tiling Wayland compositor.",
+    "extra": {
+      "period": "weekly",
+      "language": "Rust",
+      "stars": "12748"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "tile-ai/tilelang@weekly",
+    "title": "   tile-ai / tilelang",
+    "url": "https://github.com/tile-ai/tilelang",
+    "description": "Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels",
+    "extra": {
+      "period": "weekly",
+      "language": "C++",
+      "stars": "3177"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "twitter/the-algorithm@monthly",
+    "title": "   twitter / the-algorithm",
+    "url": "https://github.com/twitter/the-algorithm",
+    "description": "Source code for the X Recommendation Algorithm",
+    "extra": {
+      "period": "monthly",
+      "language": "Scala",
+      "stars": "67459"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Alibaba-NLP/DeepResearch@monthly",
+    "title": "   Alibaba-NLP / DeepResearch",
+    "url": "https://github.com/Alibaba-NLP/DeepResearch",
+    "description": "Tongyi Deep Research, the Leading Open-source Deep Research Agent",
+    "extra": {
+      "period": "monthly",
+      "language": "Python",
+      "stars": "15441"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Physical-Intelligence/openpi@monthly",
+    "title": "   Physical-Intelligence / openpi",
+    "url": "https://github.com/Physical-Intelligence/openpi",
+    "description": null,
+    "extra": {
+      "period": "monthly",
+      "language": "Python",
+      "stars": "8097"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "harry0703/MoneyPrinterTurbo@monthly",
+    "title": "   harry0703 / MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "description": "利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM.",
+    "extra": {
+      "period": "monthly",
+      "language": "Python",
+      "stars": "45707"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "modelcontextprotocol/registry@monthly",
+    "title": "   modelcontextprotocol / registry",
+    "url": "https://github.com/modelcontextprotocol/registry",
+    "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
+    "extra": {
+      "period": "monthly",
+      "language": "Go",
+      "stars": "5464"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "humanlayer/humanlayer@monthly",
+    "title": "   humanlayer / humanlayer",
+    "url": "https://github.com/humanlayer/humanlayer",
+    "description": "The best way to get AI coding agents to solve hard problems in complex codebases.",
+    "extra": {
+      "period": "monthly",
+      "language": "TypeScript",
+      "stars": "5596"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "openai/codex@monthly",
+    "title": "   openai / codex",
+    "url": "https://github.com/openai/codex",
+    "description": "Lightweight coding agent that runs in your terminal",
+    "extra": {
+      "period": "monthly",
+      "language": "Rust",
+      "stars": "46069"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "dataease/SQLBot@monthly",
+    "title": "   dataease / SQLBot",
+    "url": "https://github.com/dataease/SQLBot",
+    "description": "🔥 基于大模型和 RAG 的智能问数系统。Text-to-SQL Generation via LLMs using RAG.",
+    "extra": {
+      "period": "monthly",
+      "language": "Python",
+      "stars": "3594"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "CorentinJ/Real-Time-Voice-Cloning@monthly",
+    "title": "   CorentinJ / Real-Time-Voice-Cloning",
+    "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+    "description": "Clone a voice in 5 seconds to generate arbitrary speech in real-time",
+    "extra": {
+      "period": "monthly",
+      "language": "Python",
+      "stars": "57992"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "coinbase/x402@monthly",
+    "title": "   coinbase / x402",
+    "url": "https://github.com/coinbase/x402",
+    "description": "A payments protocol for the internet. Built on HTTP.",
+    "extra": {
+      "period": "monthly",
+      "language": "TypeScript",
+      "stars": "1947"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "ItzCrazyKns/Perplexica@monthly",
+    "title": "   ItzCrazyKns / Perplexica",
+    "url": "https://github.com/ItzCrazyKns/Perplexica",
+    "description": "Perplexica is an AI-powered search engine. It is an Open source alternative to Perplexity AI",
+    "extra": {
+      "period": "monthly",
+      "language": "TypeScript",
+      "stars": "26357"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "firebase/genkit@monthly",
+    "title": "   firebase / genkit",
+    "url": "https://github.com/firebase/genkit",
+    "description": "Open-source framework for building AI-powered apps in JavaScript, Go, and Python, built and used in production by Google",
+    "extra": {
+      "period": "monthly",
+      "language": "TypeScript",
+      "stars": "4359"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "gin-gonic/gin@monthly",
+    "title": "   gin-gonic / gin",
+    "url": "https://github.com/gin-gonic/gin",
+    "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+    "extra": {
+      "period": "monthly",
+      "language": "Go",
+      "stars": "86261"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "uutils/coreutils@monthly",
+    "title": "   uutils / coreutils",
+    "url": "https://github.com/uutils/coreutils",
+    "description": "Cross-platform Rust rewrite of the GNU coreutils",
+    "extra": {
+      "period": "monthly",
+      "language": "Rust",
+      "stars": "21804"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "bytebot-ai/bytebot@monthly",
+    "title": "   bytebot-ai / bytebot",
+    "url": "https://github.com/bytebot-ai/bytebot",
+    "description": "Bytebot is a self-hosted AI desktop agent that automates computer tasks through natural language commands, operating within a containerized Linux desktop environment.",
+    "extra": {
+      "period": "monthly",
+      "language": "TypeScript",
+      "stars": "8594"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "WebGoat/WebGoat@monthly",
+    "title": "   WebGoat / WebGoat",
+    "url": "https://github.com/WebGoat/WebGoat",
+    "description": "WebGoat is a deliberately insecure application",
+    "extra": {
+      "period": "monthly",
+      "language": "JavaScript",
+      "stars": "8518"
+    }
+  },
+  {
+    "source": "github",
+    "source_id": "Stirling-Tools/Stirling-PDF@monthly",
+    "title": "   Stirling-Tools / Stirling-PDF",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "description": "#1 Locally hosted web application that allows you to perform various operations on PDF files",
+    "extra": {
+      "period": "monthly",
+      "language": "Java",
+      "stars": "68302"
+    }
+  }
+]
